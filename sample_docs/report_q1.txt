@@ -1,0 +1,25 @@
+QUARTERLY PERFORMANCE REPORT - Q1 2024
+
+Title: Q1 2024 Business Performance Report
+Author: Ankit Verma, Analytics Team
+Date: 2024-04-05
+Department: Business Intelligence
+
+Executive Summary:
+This report covers the performance metrics of XYZ Corporation
+for the first quarter of 2024 (January to March).
+
+Key Findings:
+1. Revenue grew by 23% compared to Q4 2023
+2. Customer acquisition cost reduced by 15%
+3. Net Promoter Score improved from 42 to 67
+4. Product returns decreased by 8% due to quality improvements
+5. Top performing region: North India with 34% of total revenue
+
+Recommendations:
+- Increase marketing budget for South India expansion
+- Hire 3 additional support staff to handle growth
+- Launch loyalty program in Q2 2024
+
+Prepared by: Ankit Verma
+Approved by: CEO, XYZ Corporation

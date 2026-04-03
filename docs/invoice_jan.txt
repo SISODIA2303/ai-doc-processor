@@ -1,0 +1,24 @@
+INVOICE
+
+Vendor: Acme Ltd
+Invoice Number: INV-2024-001
+Invoice Date: 2024-01-10
+Due Date: 2024-01-31
+
+Bill To:
+XYZ Corporation
+123 Business Street
+New Delhi, India
+
+Line Items:
+1. Web Development Services - 3000.00
+2. UI/UX Design - 800.00
+3. Hosting Setup - 400.00
+
+Subtotal: 4200.00
+Tax (18% GST): 756.00
+Total Amount Due: 4956.00
+
+Payment Method: Bank Transfer
+Bank: HDFC Bank
+Account: 1234567890

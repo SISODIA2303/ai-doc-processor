@@ -1,0 +1,26 @@
+SERVICE AGREEMENT CONTRACT
+
+Parties:
+- Client: XYZ Corporation, represented by Mr. Raj Sharma
+- Service Provider: TechSoft Solutions Pvt Ltd, represented by Ms. Priya Mehta
+
+Effective Date: 2024-02-01
+Termination Date: 2025-01-31
+
+Scope of Work:
+The Service Provider agrees to deliver software development and maintenance
+services including backend API development, database management, and
+monthly reporting.
+
+Key Obligations:
+1. Service Provider will deliver monthly progress reports
+2. Client will make payment within 15 days of invoice
+3. Both parties will maintain confidentiality of shared data
+4. Service Provider will ensure 99.9% uptime for hosted services
+
+Penalty Clause:
+Delays beyond 7 days will incur a 2% penalty on monthly fee.
+
+Signatures:
+Raj Sharma - XYZ Corporation
+Priya Mehta - TechSoft Solutions Pvt Ltd
